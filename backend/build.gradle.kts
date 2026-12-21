@@ -40,10 +40,10 @@ dependencies {
     runtimeOnly("io.jsonwebtoken:jjwt-jackson:$jjwtVersion")
 
     // API docs (Swagger UI doubles as the MVP admin console)
-    implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:2.10.0")
+    implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:2.10.2")
 
     // Media storage
-    implementation("com.cloudinary:cloudinary-http5:2.6.0")
+    implementation("com.cloudinary:cloudinary-http5:2.7.0")
 
     testImplementation("org.springframework.boot:spring-boot-starter-test")
     testImplementation("org.springframework.boot:spring-boot-testcontainers")
